@@ -75,6 +75,10 @@ Build the client with:
 
 ```bash
 cd client
+
+## Visual
+<img width="1917" height="971" alt="image" src="https://github.com/user-attachments/assets/27490988-a999-4d1d-8dd0-a6244d45a5a0" />
+
 npm run build
 ```
 
