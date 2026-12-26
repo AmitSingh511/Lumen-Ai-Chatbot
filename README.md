@@ -2,6 +2,10 @@
 
 Lumen AI is a full-screen chatbot built with React and Express. It sends chat messages to OpenRouter and displays the assistant's Markdown replies in a clean, responsive interface.
 
+## Visuals
+<img width="1918" height="967" alt="Screenshot 2026-12-26 120011" src="https://github.com/user-attachments/assets/d7af5e15-3489-4d76-843a-830d28303d87" />
+
+
 ## Features
 
 - Full-screen chat layout for desktop and mobile
@@ -75,10 +79,6 @@ Build the client with:
 
 ```bash
 cd client
-
-## Visual
-<img width="1917" height="971" alt="image" src="https://github.com/user-attachments/assets/27490988-a999-4d1d-8dd0-a6244d45a5a0" />
-
 npm run build
 ```
 
